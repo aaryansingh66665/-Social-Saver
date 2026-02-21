@@ -3,7 +3,10 @@
 An AI-powered web app that lets you save Instagram Reels, automatically extract captions, classify them into categories, and generate summaries using Google Gemini AI. All saved reels are organized in a dashboard with options to add and delete.
 
 ---
-
+# demo link
+https://drive.google.com/file/d/16BsdD7kWsyoI-nROvkhr3dQFuBcYkE_N/view?usp=sharing
+# diagram link
+https://drive.google.com/file/d/1U1m0xcVFSVaJawlYYejYLphxFiX9MGFb/view?usp=sharing
 # Features
 
 * Save Instagram Reel links
