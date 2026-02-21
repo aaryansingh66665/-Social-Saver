@@ -1,6 +1,6 @@
 import google.generativeai as genai
 
-genai.configure(api_key="AIzaSyARadCf802OzXCt2x4eJxe9tN0Z9mdTq9c")
+genai.configure(api_key="api")
 
 model = genai.GenerativeModel("gemini-2.5-flash")
 
@@ -34,5 +34,6 @@ Summary: Workout video
         if "Summary:" in line:
 
             summary = line.split(":")[1].strip()
+
 
     return category, summary
